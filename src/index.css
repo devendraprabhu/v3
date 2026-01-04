@@ -1,0 +1,18 @@
+@import "tailwindcss";
+body{
+  background-color: #001F3D;
+}
+
+@keyframes spin {
+  from{
+    transform:rotateX(0deg);
+  }
+  to{
+    transform:rotateX(360deg);
+  
+}
+}
+
+#react{
+  animation: spin 3s linear infinite
+}
